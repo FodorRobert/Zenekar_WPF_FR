@@ -1,0 +1,16 @@
+﻿<Window x:Class="Vizsga.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Vizsga"
+        mc:Ignorable="d"
+        Title="Eggyüttesek" Height="450" Width="800">
+    <Grid>
+        <DataGrid x:Name="dataGrid1" Margin="0,0,292,0"/>
+        <Button x:Name="button1" Content="Leghosszabb album" HorizontalAlignment="Left" Margin="559,60,0,0" VerticalAlignment="Top" Height="34" Width="190" Click="button1_Click"/>
+        <Button x:Name="button2" Content="Tagok száma" HorizontalAlignment="Left" Margin="559,113,0,0" VerticalAlignment="Top" Height="34" Width="190" Click="button2_Click"/>
+        <Button x:Name="button3" Content="Kilépés" HorizontalAlignment="Left" Margin="559,343,0,0" VerticalAlignment="Top" Height="34" Width="190" Click="button3_Click"/>
+
+    </Grid>
+</Window>
